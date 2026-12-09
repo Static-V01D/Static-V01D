@@ -13,7 +13,7 @@ I build web applications with **C# and ASP.NET Core**, **React** and **SQL datab
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [Hospital Management System](https://github.com/Static-V01D/Hospital_Database) | Full-stack platform for patients, doctors, appointments, consultations and billing, with automated tests and CI | ASP.NET Core · React · PostgreSQL (Supabase) · GitHub Actions |
-| [Secure Auth & Data App](https://github.com/Static-V01D/Mini-App-Segura-de-Autenticaci-n-y-Datos) | Library app with login, roles and CRUD, built to show security practices: credential handling, logging and a threat model | C# · .NET |
+| [Secure Auth & Data App](https://github.com/Static-V01D/Mini-App-Segura-de-Autenticacion-y-Datos) | Library app with login, roles and CRUD, built to show security practices: credential handling, logging and a threat model | C# · .NET |
 | [Simple Movie Database](https://github.com/Static-V01D/Simple-Movie-Database) | Server-side rendered web app that manages movies, actors and the links between them | C# · .NET |
 | [Contact Book App](https://github.com/Static-V01D/Contact_Book_App) | Mobile app to add, edit, search and delete contacts, stored locally on the device | React Native · Realm |
 
