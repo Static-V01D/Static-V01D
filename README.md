@@ -1,71 +1,45 @@
-<!--<img src="Github_Banner.PNG" alt="GitHub Banner" width="100%" /> -->
+# Hi, I'm Luis Cátala García 👋
 
-<h1> Programmer | Game Developer | Web Developer</h1>
+**Computer Science student at Inter American University of Puerto Rico** · Full-stack developer · C# / .NET · React · SQL
 
-<h2> Hello World!, I'm Luis Cátala, a Puerto Rican Game & Web Developer :</h2>
+I build web applications with **C# and ASP.NET Core**, **React** and **SQL databases**, with a focus on handling data correctly and securely. I also build games in Unity and Unreal Engine.
 
-Currently studying Computer Science at Interamerican University of Puerto Rico.
+🔎 **Looking for a software development internship for Summer 2027** · Bilingual: English / Spanish · Puerto Rico
 
+---
 
-Game & Web Developer. I'm a passionate developer with a strong foundation in both game development and web technologies. My experience spans across engines like Unity and Unreal Engine, where I specialize in C#, C++, and visual scripting to build immersive, interactive experiences. On the web side, I develop responsive and visually engaging websites using HTML, CSS, and JavaScript frameworks. I'm used to managing game assets, implementing gameplay systems. I also use GitHub for version control and collaborative development, ensuring efficiency and code quality in every project.
+## Featured projects
 
-###
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Hospital Management System](https://github.com/Static-V01D/Hospital_Database) | Full-stack platform for patients, doctors, appointments, consultations and billing, with automated tests and CI | ASP.NET Core · React · PostgreSQL (Supabase) · GitHub Actions |
+| [Secure Auth & Data App](https://github.com/Static-V01D/Mini-App-Segura-de-Autenticaci-n-y-Datos) | Library app with login, roles and CRUD, built to show security practices: credential handling, logging and a threat model | C# · .NET |
+| [Simple Movie Database](https://github.com/Static-V01D/Simple-Movie-Database) | Server-side rendered web app that manages movies, actors and the links between them | C# · .NET |
+| [Contact Book App](https://github.com/Static-V01D/Contact_Book_App) | Mobile app to add, edit, search and delete contacts, stored locally on the device | React Native · Realm |
 
-<!--<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Static-V01D&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=merko&locale=en&hide_border=false" height="150" alt="stats graph"  /> 
-</div>
+## Tech
 
-
-###
-
-<!--<img align="right" height="150" src=""  /> -->
-
-###
+- **Languages:** C#, JavaScript, TypeScript, Python, C++, SQL, HTML, CSS
+- **Frameworks:** ASP.NET Core, React, React Native, Unity, Unreal Engine
+- **Data & tools:** PostgreSQL, Supabase, Git, GitHub Actions
 
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
 </div>
 
-###
+## Contact
 
-<div align="left">
-  
-  <a href="https://www.linkedin.com/in/luis-a-catala-garcia-3a55a2196" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" /></a>
-
-  <a href="https://x.com/V01D_4" target="_blank">
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo" />
-</a>
-
-</div>
-
-###
-
-
-###
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
-
-
-
-
-
-
-
-
-
+<a href="https://www.linkedin.com/in/luis-a-catala-garcia-3a55a2196" target="_blank">
+<img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" /></a>
